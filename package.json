@@ -4,8 +4,10 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "test": "python3 scripts/verify_portfolio.py",
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check public/script.js && node --check server.js"
   },
   "keywords": [],
   "author": "",

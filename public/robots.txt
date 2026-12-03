@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rynikz-portfolio.vercel.app/sitemap.xml

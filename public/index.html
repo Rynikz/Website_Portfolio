@@ -1,297 +1,462 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Wahyu Adji Agus Saputra</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a0f1d">
+<title>Wahyu Adji | iOS Development, Machine Learning &amp; Robotics</title>
+<meta name="description" content="Wahyu Adji’s portfolio: Apple platform prototypes, hand-sign recognition with CNN and MobileNetV2, IoT automation, and STM32 robot motion control. Explore my work and contributions.">
+<link rel="canonical" href="https://rynikz-portfolio.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wahyu Adji — iOS developer with a robotics foundation">
+<meta property="og:description" content="Explore how I build Apple experiences, computer vision projects, and connected systems.">
+<meta property="og:url" content="https://rynikz-portfolio.vercel.app/">
+<meta property="og:image" content="https://rynikz-portfolio.vercel.app/images/profile/profile.jpg">
+<meta property="og:image:alt" content="Wahyu Adji Agus Saputra">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer>
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Wahyu Adji Agus Saputra", "url": "https://rynikz-portfolio.vercel.app/", "sameAs": ["https://github.com/Rynikz", "https://www.linkedin.com/in/wahyuadjias/"], "alumniOf": {"@type": "CollegeOrUniversity", "name": "Yogyakarta State University"}, "knowsAbout": ["Swift", "Python", "C++", "ARKit", "Computer vision", "STM32", "Robot motion control"]}</script>
 </head>
 <body>
-    <div class="aurora-blob"></div><div class="aurora-blob"></div>
-    <header><nav><button class="hamburger" id="menu-toggle" aria-label="Open navigation menu"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button></nav></header>
-    <div class="backdrop" id="backdrop"></div>
-    <aside class="sidebar-nav" id="sidebar-nav"><button class="close-btn" id="close-menu" aria-label="Close navigation menu">&times;</button><ul><li><a href="#about" class="nav-link">About Me</a></li><li><a href="#experience" class="nav-link">Experience</a></li><li><a href="#projects" class="nav-link">Projects</a></li><li><a href="#awards" class="nav-link">Awards</a></li><li><a href="#certifications" class="nav-link">Certifications</a></li><li><a href="#contact" class="nav-link">Contact</a></li></ul></aside>
-
-    <main>
-        <section id="hero">
-            <div class="hero-content">
-                <p class="hero-intro">Hello, I'm Wahyu Adji Agus Saputra</p>
-                <h1>I'm a <span id="typing-text"></span></h1>
-                <p class="hero-subtitle">Hardware Programmer with a deep passion for robotics and machine learning.</p>
-                <div class="social-links">
-                    <a href="https://github.com/Rynikz" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/wahyuadjias" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="mailto:ranggaldrian143@gmail.com" target="_blank" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                </div>
-            </div>
-        </section>
-
-        <section id="about">
-            <div class="about-container fade-in">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-content">
-                    <div class="about-image">
-                        <img src="images/profile/profile.jpg" alt="Photo of Wahyu Adji Agus Saputra">
-                    </div>
-                    <div class="about-text">
-                        <h3>Hardware Programmer & AI Enthusiast</h3>
-                        <p>I am a dedicated student in the Mechatronics Engineering Education program at Yogyakarta State University with hands-on experience as a Hardware Programmer for a competitive robotics team. Beyond my core curriculum, I am passionate about furthering my expertise in machine learning through specialized bootcamps and self-directed study, aiming to build robust, intelligent systems from the ground up.</p>
-                        <a href="images/cv/CV-Wahyu-Adji-Saputra.pdf" download="CV-Wahyu-Adji-Saputra.pdf" class="cv-button">
-                            Download CV <i class="fas fa-download"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="education">
-            <h2 class="section-title fade-in">Education</h2>
-            <div class="project-grid fade-in">
-                <div class="project-card">
-                    <div class="project-info">
-                        <h3>Universitas Negeri Yogyakarta (UNY)</h3>
-                        <p><strong>Mechatronics Engineering Education</strong> (2021 - Present)</p>
-                        <p>As an active team member in the annual Indonesian Robot Contest (KRI), my team has been recognized with multiple awards. I have also engaged in various course projects that closely relate to my mechatronics engineering curriculum.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="experience">
-            <h2 class="section-title fade-in">Professional Experience</h2>
-            <div class="project-grid fade-in">
-                 <div class="project-card">
-                    <div class="project-info">
-                        <h3>Head of Motion Programmer</h3>
-                        <p><strong>MOBO-EVO Robotics Team</strong> (2022 - 2023)</p>
-                        <p>Served as the Coordinator for the Motion Programmer division, where I managed the complete workflow, from creating the annual program and development schedule to overseeing team progress for one full year.</p>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-info">
-                        <h3>AI Apprenticeship</h3>
-                        <p><strong>Laskar AI</strong></p>
-                        <p>Completed an intensive apprenticeship focused on Artificial Intelligence, gaining practical skills and experience in building and deploying AI models.</p>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-info">
-                        <h3>Cloud Computing Cohort</h3>
-                        <p><strong>AWS re/Start</strong></p>
-                        <p>Participated in the AWS re/Start program, a full-time, classroom-based skills development program that prepares individuals for careers in the cloud.</p>
-                    </div>
-                </div>
-                 <div class="project-card">
-                    <div class="project-info">
-                        <h3>Robotics Team Member</h3>
-                        <p><strong>UNY Robotics Team</strong> (2021 - 2024)</p>
-                        <p>For three consecutive years, I have actively participated in national robotics competitions organized by the Indonesian National Achievement Center (PUSPRESNAS).</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-       <section id="projects">
-            <h2 class="section-title fade-in">Projects</h2>
-            <div class="project-grid fade-in">
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <iframe src="images/exp/shroomery.pdf" height="250" style="border:none;" title="Shroomery project"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>IoT Project: Shroomery</h3>
-                        <p>Engineered a real-time mushroom monitoring system with automated environmental controls to optimize growth conditions and ensure ideal harvests.</p>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <iframe src="images/exp/signbridge.pdf" height="250" style="border:none;" title="Signbridge project"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>AI Project: SignBridge</h3>
-                        <p>Developed an innovative two-way sign language translator that detects both SIBI and BISINDO gestures, converting them into real-time text and audio to bridge communication gaps.</p>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <iframe src="images/exp/Dashboard_DataScience_Wahyu.pdf" height="250" style="border:none;" title="Data Science Dashboard"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>Project: Data Science Dashboard</h3>
-                        <p>An interactive dashboard for data analysis visualization.</p>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <iframe src="images/exp/Dashboard_Monitoring_Performa_Mahasiswa_-_Wahyu_Adji.pdf" height="250" style="border:none;" title="Performance Monitoring Dashboard"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>Project: Performance Monitoring Dashboard</h3>
-                        <p>A dashboard to monitor student academic performance.</p>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <section id="awards">
-            <h2 class="section-title fade-in">Honors & Awards</h2>
-            <div class="project-grid fade-in">
-                <div class="project-card">
-                    <div class="project-image"><iframe src="images/awards/nasional_UMS.pdf" height="250" style="border:none;" title="Sertifikat KRI Nasional 2024"></iframe></div>
-                    <div class="project-info"><h3>2nd Place Winner, National</h3><p>Indonesian Robot Contest (KRI) 2024, Wheeled Soccer Robot Division.</p></div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image"><iframe src="images/awards/wilayah_UMS.pdf" height="250" style="border:none;" title="Sertifikat KRI Wilayah 2024"></iframe></div>
-                    <div class="project-info"><h3>2nd Place Winner, Regional</h3><p>Indonesian Robot Contest (KRI) 2024, Wheeled Soccer Robot Division.</p></div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image"><iframe src="images/awards/nasional_USM.pdf" height="250" style="border:none;" title="Sertifikat KRI Nasional 2023"></iframe></div>
-                    <div class="project-info"><h3>2nd Place Winner, National</h3><p>Indonesian Robot Contest (KRI) 2023, Wheeled Soccer Robot Division.</p></div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image"><iframe src="images/awards/wilayah_USM.pdf" height="250" style="border:none;" title="Sertifikat KRI Wilayah 2023"></iframe></div>
-                    <div class="project-info"><h3>1st Place Winner, Regional</h3><p>Indonesian Robot Contest (KRI) 2023, Wheeled Soccer Robot Division.</p></div>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills">
-             <h2 class="section-title fade-in">Skills & Technologies</h2>
-             <div class="skills-logo-grid fade-in">
-                <div class="skill-item"><i class="devicon-cplusplus-plain"></i><span>C++</span></div>
-                <div class="skill-item"><i class="devicon-c-plain"></i><span>C</span></div>
-                <div class="skill-item"><i class="devicon-python-plain"></i><span>Python</span></div>
-                <div class="skill-item"><i class="devicon-csharp-plain"></i><span>C#</span></div>
-                <div class="skill-item"><i class="devicon-javascript-plain"></i><span>JavaScript</span></div>
-                <div class="skill-item"><i class="devicon-nodejs-plain"></i><span>Node.js</span></div>
-                <div class="skill-item"><i class="devicon-git-plain"></i><span>Git</span></div>
-                <div class="skill-item"><i class="devicon-github-original"></i><span>GitHub</span></div>
-                <div class="skill-item"><i class="devicon-docker-plain"></i><span>Docker</span></div>
-                <div class="skill-item"><i class="fas fa-brain"></i><span>AI/ML</span></div>
-                <div class="skill-item"><i class="fas fa-robot"></i><span>Robotics</span></div>
-                <div class="skill-item"><i class="fas fa-wifi"></i><span>IoT</span></div>
-             </div>
-        </section>
-
-        <section id="certifications">
-            <h2 class="section-title fade-in">Certifications</h2>
-            <div id="cert-grid" class="project-grid fade-in">
-
-                <div class="project-card cert-card">
-                    <div class="cert-image">
-                        <iframe src="images/certs/Memulai Pemrograman Software.pdf" style="border:none;" title="Sertifikat Memulai Pemrograman Software"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>Programming Basics for Software Development</h3>
-                    </div>
-                </div>
-
-                <div class="project-card cert-card">
-                    <div class="cert-image">
-                        <iframe src="images/certs/Dasar Git.pdf" style="border:none;" title="Sertifikat Dasar Git"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>Git and GitHub Fundamentals</h3>
-                    </div>
-                </div>
-
-                <div class="project-card cert-card">
-                    <div class="cert-image">
-                        <iframe src="images/certs/101.pdf" style="border:none;" title="Sertifikat Programming Logic"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>Programming Logic 101</h3>
-                    </div>
-                </div>
-
-                <div class="project-card cert-card">
-                    <div class="cert-image">
-                        <iframe src="images/certs/Pemrograman Python.pdf" style="border:none;" title="Sertifikat Pemrograman Python"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>Python Programming</h3>
-                    </div>
-                </div>
-
-                <div class="project-card cert-card">
-                    <div class="cert-image">
-                        <iframe src="images/certs/Dasar AI.pdf" style="border:none;" title="Sertifikat Dasar AI"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>Basic AI</h3>
-                    </div>
-                </div>
-
-                <div class="project-card cert-card">
-                    <div class="cert-image">
-                        <iframe src="images/certs/Dasar Visualisasi Data.pdf" style="border:none;" title="Sertifikat Dasar Visualisasi Data"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>Data Visualization</h3>
-                    </div>
-                </div>
-
-                <div class="project-card cert-card">
-                    <div class="cert-image">
-                        <iframe src="images/certs/ML Pemula.pdf" style="border:none;" title="Sertifikat ML Pemula"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>Machine Learning for Beginners</h3>
-                    </div>
-                </div>
-
-                <div class="project-card cert-card">
-                    <div class="cert-image">
-                        <iframe src="images/certs/DeepLearning.pdf" style="border:none;" title="Sertifikat DeepLearning"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>Deep Learning Fundamentals</h3>
-                    </div>
-                </div>
-
-                <div class="project-card cert-card">
-                    <div class="cert-image">
-                        <iframe src="images/certs/ML Terapan.pdf" style="border:none;" title="Sertifikat ML Terapan"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>Applied Machine Learning</h3>
-                    </div>
-                </div>
-
-                <div class="project-card cert-card">
-                    <div class="cert-image">
-                        <iframe src="images/certs/Data Science.pdf" style="border:none;" title="Sertifikat Data Science"></iframe>
-                    </div>
-                    <div class="project-info">
-                        <h3>Data Science Learning Path</h3>
-                    </div>
-                </div>
-                
-            </div>
-            <div class="show-more-container">
-                <button id="toggle-certs-btn" class="cta-button">Show More</button>
-            </div>
-        </section>
-
-        <section id="contact" class="fade-in">
-            <h2 class="section-title">Contact Me</h2>
-            <p>Interested in collaborating or just want to say hi? <br> Send me an email or connect with me on social media.</p>
-            <a href="#" class="cta-button">ranggaldrian143@gmail.com</a>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2025 Wahyu Adji Agus Saputra.</p>
-    </footer>
-
-    <script src="script.js"></script>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<nav class="nav-shell" aria-label="Main navigation">
+<a class="wordmark" href="#hero" aria-label="Wahyu Adji, home">wahyu<span>adji.</span>
+</a>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span>
+</button>
+<div class="nav-links" id="nav-links">
+<a href="#projects">Work</a>
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#contact" class="nav-contact">Let’s talk</a>
+</div>
+</nav>
+</header>
+<main id="main">
+<section id="hero" class="hero section-shell">
+<div class="hero-copy">
+<p class="eyebrow">Wahyu Adji Agus Saputra · Developer</p>
+<h1>iOS developer.<br>
+<span>A robotics foundation.</span>
+</h1>
+<p class="hero-description">I build Apple experiences, train computer vision models, and connect hardware with software. My tools include Swift, Python, and C++.</p>
+<div class="hero-actions">
+<a class="button button-primary" href="#projects">Explore my work</a>
+<a class="button button-secondary" href="images/cv/CV-Wahyu-Adji-Saputra.pdf" download>Download résumé</a>
+</div>
+<div class="hero-context">
+<span>Based in Indonesia</span>
+<span>Apple Developer Academy, Jakarta</span>
+</div>
+</div>
+<figure class="hero-portrait">
+<img src="images/profile/profile.jpg" alt="Wahyu Adji Agus Saputra" width="1106" height="836" fetchpriority="high">
+<figcaption>
+<span>Learning by building.</span>
+<span class="portrait-note">From motion control to interactive apps.</span>
+</figcaption>
+</figure>
+</section>
+<section id="projects" class="section-shell">
+<div class="section-heading">
+<div>
+<p class="eyebrow">Selected work</p>
+<h2>What I built.<br>How I built it.</h2>
+</div>
+<p class="section-intro">A closer look at my contributions across apps, machine learning, and connected systems.</p>
+</div>
+<div class="project-toolbar" id="project-toolbar" hidden>
+<div class="filters" role="group" aria-label="Filter projects">
+<button type="button" class="filter-button" data-filter="all" aria-pressed="true">All work</button>
+<button type="button" class="filter-button" data-filter="apple" aria-pressed="false">Apple apps</button>
+<button type="button" class="filter-button" data-filter="ai" aria-pressed="false">AI &amp; data</button>
+<button type="button" class="filter-button" data-filter="systems" aria-pressed="false">IoT &amp; robotics</button>
+</div>
+<p class="result-count" id="project-count" role="status" aria-live="polite" aria-atomic="true">6 projects</p>
+</div>
+<div class="project-grid">
+<article class="project-card" data-category="apple">
+<div class="project-art art-nusaverse" aria-hidden="true">
+<span class="art-kicker">NusaVerse</span>
+<strong>A pocket<br>museum.</strong>
+<span class="art-caption">Physical card. Digital discovery.</span>
+</div>
+<div class="project-info">
+<div class="project-meta">
+<span>Apple platforms</span>
+<span>Team · Proof of concept</span>
+</div>
+<h3>NusaVerse</h3>
+<p>Bringing Indonesian culture onto a student’s desk through an interactive AR diorama.</p>
+<p class="contribution">
+<strong>My contribution</strong>Implemented card-based image tracking with ARKit, managed 3D entities with RealityKit, and integrated audio using AVFoundation.</p>
+<ul class="tags" aria-label="NusaVerse technologies">
+<li>ARKit</li>
+<li>RealityKit</li>
+<li>AVFoundation</li>
+</ul>
+<details class="project-details">
+<summary>How I built it</summary>
+<p>A physical region card triggers its corresponding cultural diorama. My proof of concept connects image tracking, AR content, and audio playback. The 3D assets were created by a teammate.</p>
+</details>
+</div>
+</article>
+<article class="project-card" data-category="ai">
+<div class="project-image image-signbridge">
+<img src="images/projects/signbridge.webp" alt="SignBridge interface showing a camera view, recognition controls, and Indonesian hand-sign references" width="900" height="1274" loading="lazy">
+</div>
+<div class="project-info">
+<div class="project-meta">
+<span>Computer vision</span>
+<span>Team · Laskar AI</span>
+</div>
+<h3>SignBridge</h3>
+<p>A sign language communication project connecting hand-sign recognition with a browser-based experience.</p>
+<p class="contribution">
+<strong>My contribution</strong>Collected hand-sign images for training, developed recognition components using CNN and MobileNetV2, and built backend functionality.</p>
+<ul class="tags" aria-label="SignBridge technologies">
+<li>Python</li>
+<li>CNN</li>
+<li>MobileNetV2</li>
+</ul>
+<details class="project-details">
+<summary>How I built it</summary>
+<p>I worked across training data collection, computer vision development, and the application backend. SignBridge was a team project; these were my areas of responsibility.</p>
+</details>
+<a class="text-link" href="images/exp/signbridge.pdf" target="_blank" rel="noopener noreferrer">View project document <span class="file-label">PDF · new tab</span>
+</a>
+</div>
+</article>
+<article class="project-card" data-category="systems">
+<div class="project-image image-shroomery">
+<img src="images/projects/shroomery.webp" alt="Shroomery project documentation showing the mushroom monitoring system" width="900" height="1274" loading="lazy">
+</div>
+<div class="project-info">
+<div class="project-meta">
+<span>IoT &amp; automation</span>
+<span>Independent project</span>
+</div>
+<h3>Shroomery</h3>
+<p>A monitoring and automation system for the growing environment in mushroom cultivation.</p>
+<p class="contribution">
+<strong>My contribution</strong>Independently built the complete project, combining real-time environmental monitoring with automated controls.</p>
+<ul class="tags" aria-label="Shroomery technologies">
+<li>IoT</li>
+<li>Monitoring</li>
+<li>Automation</li>
+</ul>
+<details class="project-details">
+<summary>How I built it</summary>
+<p>I built the project from monitoring through environmental control. Its purpose is to help maintain suitable conditions for mushroom cultivation.</p>
+</details>
+<a class="text-link" href="images/exp/shroomery.pdf" target="_blank" rel="noopener noreferrer">View project document <span class="file-label">PDF · new tab</span>
+</a>
+</div>
+</article>
+<article class="project-card" data-category="systems">
+<div class="project-art art-robotics" aria-hidden="true">
+<span class="art-kicker">MOBO-EVO</span>
+<strong>Code.<br>Control.<br>Movement.</strong>
+<span class="art-caption">Mini PC · UART · STM32 · Motors</span>
+</div>
+<div class="project-info">
+<div class="project-meta">
+<span>Embedded systems</span>
+<span>Team · 2021–2024</span>
+</div>
+<h3>Robot motion control</h3>
+<p>Motion programming for the UNY wheeled soccer robotics team.</p>
+<p class="contribution">
+<strong>My contribution</strong>Programmed STM32 microcontrollers, calculated omnidirectional wheel velocities, implemented PID control, and parsed serial data between robot components.</p>
+<ul class="tags" aria-label="Robot motion control technologies">
+<li>C / C++</li>
+<li>STM32</li>
+<li>PID</li>
+<li>UART</li>
+</ul>
+<details class="project-details">
+<summary>How I built it</summary>
+<p>Used encoder and IMU feedback to control motor speed, robot velocity, and heading. Connected the Mini PC, STM32, and sensors through UART. As division coordinator in 2022–2023, I planned technical milestones, mentored junior members, and coordinated with mechanical and electrical divisions.</p>
+</details>
+<a class="text-link" href="#awards">Explore the team’s competition results</a>
+</div>
+</article>
+<article class="project-card" data-category="ai">
+<div class="project-image image-data-science">
+<img src="images/projects/data-science.webp" alt="Employee attrition dashboard with department comparisons and a risk table" width="900" height="676" loading="lazy">
+</div>
+<div class="project-info">
+<div class="project-meta">
+<span>Data visualization</span>
+<span>Dashboard project</span>
+</div>
+<h3>Data science dashboard</h3>
+<p>An interactive view of employee attrition data.</p>
+<p class="contribution">
+<strong>My contribution</strong>Built a Google Looker Studio dashboard to visualize and explore data, making comparisons available in one interface.</p>
+<ul class="tags" aria-label="Data science dashboard technologies">
+<li>Google Looker Studio</li>
+<li>Data visualization</li>
+</ul>
+<a class="text-link" href="images/exp/Dashboard_DataScience_Wahyu.pdf" target="_blank" rel="noopener noreferrer">View project document <span class="file-label">PDF · new tab</span>
+</a>
+</div>
+</article>
+<article class="project-card" data-category="ai">
+<div class="project-image image-student-performance">
+<img src="images/projects/student-performance.webp" alt="Student academic performance dashboard showing graduation distributions and course comparisons" width="900" height="1407" loading="lazy">
+</div>
+<div class="project-info">
+<div class="project-meta">
+<span>Data visualization</span>
+<span>Dashboard project</span>
+</div>
+<h3>Academic performance dashboard</h3>
+<p>A visual overview of student academic performance.</p>
+<p class="contribution">
+<strong>My contribution</strong>Built a Google Looker Studio dashboard to visualize academic data and support exploration of student performance.</p>
+<ul class="tags" aria-label="Academic performance dashboard technologies">
+<li>Google Looker Studio</li>
+<li>Data visualization</li>
+</ul>
+<a class="text-link" href="images/exp/Dashboard_Monitoring_Performa_Mahasiswa_-_Wahyu_Adji.pdf" target="_blank" rel="noopener noreferrer">View project document <span class="file-label">PDF · new tab</span>
+</a>
+</div>
+</article>
+</div>
+<details class="more-work" id="more-apple-work">
+<summary>More Apple Academy work</summary>
+<div class="work-list">
+<article>
+<h3>BurnBody</h3>
+<p>Built a fitness proof of concept with randomized exercise quests and used Apple Watch motion data through Core Motion to detect and count repetitions.</p>
+<span>Proof of concept · Core Motion · Frontend</span>
+</article>
+<article>
+<h3>Nusakala</h3>
+<p>Contributed to an iPadOS MVP about the Majapahit era, combining an Indonesian map, a timeline, and character-based storytelling.</p>
+<span>MVP · iPadOS · Frontend</span>
+</article>
+<article>
+<h3>Beat</h3>
+<p>Designed the interface and information architecture for step-by-step CPR guidance, translating published AHA and St John Ambulance guidance into a digital tutorial.</p>
+<span>UI/UX design · Instructional content</span>
+</article>
+<article>
+<h3>Around</h3>
+<p>Researched how learners discover entertainment destinations in Thamrin Nine and contributed to an AR wayfinding concept.</p>
+<span>User research · Concept development</span>
+</article>
+<article>
+<h3>Mo-Nanya</h3>
+<p>Led research into peer collaboration needs and helped define an iOS concept connecting people with similar interests.</p>
+<span>User research · Concept development</span>
+</article>
+</div>
+</details>
+</section>
+<section id="about" class="section-shell">
+<div class="section-heading">
+<div>
+<p class="eyebrow">About me</p>
+<h2>A practical way<br>of learning.</h2>
+</div>
+</div>
+<div class="about-layout">
+<div class="about-text">
+<p>I’m a Mechatronics Engineering Education graduate from Yogyakarta State University. My foundation in robotics taught me to break a system into parts, test how they interact, and work through the details until they connect.</p>
+<p>I now bring that approach to Apple app development and machine learning. At Apple Developer Academy, I work with teammates across research, design, and development to turn user needs into prototypes we can test.</p>
+<p>My experience ranges from capturing training images for SignBridge to coordinating motion programming for a competitive robotics team. I enjoy understanding both the software and the system around it.</p>
+<div class="inline-links">
+<a href="https://github.com/Rynikz" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a href="https://www.linkedin.com/in/wahyuadjias/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</div>
+</div>
+<aside id="education" class="education-card" aria-labelledby="education-title">
+<p class="eyebrow">Education</p>
+<h3 id="education-title">Yogyakarta State University</h3>
+<p>Mechatronics Engineering Education<br>
+<strong>S.Pd. · 2021–2025</strong>
+</p>
+<div class="gpa">
+<strong>3.69<span> / 4.00</span>
+</strong>
+<span>Grade point average</span>
+</div>
+</aside>
+</div>
+</section>
+<section id="experience" class="section-shell">
+<div class="section-heading">
+<div>
+<p class="eyebrow">Experience & training</p>
+<h2>Building skills.<br>Working with people.</h2>
+</div>
+<p class="section-intro">Learning programs and a university robotics team shaped how I research, build, and collaborate.</p>
+</div>
+<div class="timeline">
+<article class="experience-row">
+<div class="experience-date">Mar 2026–Present<span>Learning program</span>
+</div>
+<div>
+<h3>Apple Developer Academy @ UC, Jakarta</h3>
+<p class="role">Learner · Apple Platform Development</p>
+<p>Work in multidisciplinary teams on user research, UI/UX, prototyping, and iOS/iPadOS experiences. Implemented AR image tracking in NusaVerse and explored Apple Watch motion sensing in BurnBody.</p>
+</div>
+</article>
+<article class="experience-row">
+<div class="experience-date">Feb–Sep 2025<span>AI training</span>
+</div>
+<div>
+<h3>Laskar AI / Dicoding</h3>
+<p class="role">Machine Learning &amp; Data Science</p>
+<p>Completed training in machine learning, deep learning, data analysis, and visualization. Applied that learning in SignBridge through training-image collection, computer vision development, and backend work.</p>
+</div>
+</article>
+<article class="experience-row">
+<div class="experience-date">Jul–Oct 2025<span>Cloud training</span>
+</div>
+<div>
+<h3>AWS re/Start · Orbit Future Academy</h3>
+<p class="role">Cloud Computing Training</p>
+<p>Completed cloud training covering AWS fundamentals, Python, Linux, and networking. Earned the AWS re/Start Graduate credential in October 2025.</p>
+</div>
+</article>
+<article class="experience-row">
+<div class="experience-date">2021–2024<span>University team</span>
+</div>
+<div>
+<h3>MOBO-EVO · UNY Robotics Team</h3>
+<p class="role">Hardware Programmer · Motion Programming Coordinator, 2022–2023</p>
+<p>Developed STM32 motion control and serial communication. Planned the division’s technical milestones, mentored junior members, and coordinated integration with mechanical and electrical teams.</p>
+</div>
+</article>
+</div>
+</section>
+<section id="skills" class="section-shell">
+<div class="section-heading">
+<div>
+<p class="eyebrow">Technical toolkit</p>
+<h2>Tools, with context.</h2>
+</div>
+</div>
+<div class="skill-grid">
+<article>
+<h3>Apple development</h3>
+<p>Swift · SwiftUI · ARKit · RealityKit · AVFoundation · Core Motion</p>
+<a href="#projects">Applied in Apple Academy projects</a>
+</article>
+<article>
+<h3>Machine learning &amp; data</h3>
+<p>Python · CNN · MobileNetV2 · Google Looker Studio</p>
+<a href="#projects">Applied in SignBridge &amp; dashboards</a>
+</article>
+<article>
+<h3>Embedded systems</h3>
+<p>C / C++ · STM32 · STM32CubeMX · UART · PID control</p>
+<a href="#projects">Applied in competitive robotics</a>
+</article>
+</div>
+<p class="supporting-skills">Additional tools &amp; foundations: Git, GitHub, Docker, JavaScript, Node.js, and AWS fundamentals.</p>
+</section>
+<section id="awards" class="section-shell">
+<div class="section-heading">
+<div>
+<p class="eyebrow">Honors & awards</p>
+<h2>Results we earned<br>as a team.</h2>
+</div>
+<p class="section-intro">MOBO-EVO, Indonesian Robot Contest (KRI), Wheeled Soccer Robot Division.</p>
+</div>
+<div class="award-list">
+<a class="award-row" href="images/awards/nasional_UMS.pdf" target="_blank" rel="noopener noreferrer">
+<span>2024 · National</span>
+<h3>2nd place</h3>
+<span>View certificate <small>PDF · new tab</small>
+</span>
+</a>
+<a class="award-row" href="images/awards/wilayah_UMS.pdf" target="_blank" rel="noopener noreferrer">
+<span>2024 · Regional</span>
+<h3>2nd place</h3>
+<span>View certificate <small>PDF · new tab</small>
+</span>
+</a>
+<a class="award-row" href="images/awards/nasional_USM.pdf" target="_blank" rel="noopener noreferrer">
+<span>2023 · National</span>
+<h3>2nd place</h3>
+<span>View certificate <small>PDF · new tab</small>
+</span>
+</a>
+<a class="award-row" href="images/awards/wilayah_USM.pdf" target="_blank" rel="noopener noreferrer">
+<span>2023 · Regional</span>
+<h3>1st place</h3>
+<span>View certificate <small>PDF · new tab</small>
+</span>
+</a>
+</div>
+</section>
+<section id="certifications" class="section-shell">
+<div class="section-heading">
+<div>
+<p class="eyebrow">Continued learning</p>
+<h2>Course credentials.</h2>
+</div>
+<p class="section-intro">Selected coursework in programming, AI, and data. Open the original certificates for details.</p>
+</div>
+<div class="credential-list">
+<a href="images/certs/ML%20Terapan.pdf" target="_blank" rel="noopener noreferrer">Applied Machine Learning<span>Certificate · PDF · new tab</span>
+</a>
+<a href="images/certs/DeepLearning.pdf" target="_blank" rel="noopener noreferrer">Deep Learning Fundamentals<span>Certificate · PDF · new tab</span>
+</a>
+<a href="images/certs/Data%20Science.pdf" target="_blank" rel="noopener noreferrer">Data Science<span>Certificate · PDF · new tab</span>
+</a>
+<a href="images/certs/Pemrograman%20Python.pdf" target="_blank" rel="noopener noreferrer">Python Programming<span>Certificate · PDF · new tab</span>
+</a>
+</div>
+<details class="more-work">
+<summary>View all course credentials</summary>
+<div class="credential-list">
+<a href="images/certs/MSML.pdf" target="_blank" rel="noopener noreferrer">Building Machine Learning Systems<span>Certificate · PDF · new tab</span>
+</a>
+<a href="images/certs/ML%20Pemula.pdf" target="_blank" rel="noopener noreferrer">Machine Learning for Beginners<span>Certificate · PDF · new tab</span>
+</a>
+<a href="images/certs/Analisis%20data.pdf" target="_blank" rel="noopener noreferrer">Data Analysis<span>Certificate · PDF · new tab</span>
+</a>
+<a href="images/certs/Dasar%20Visualisasi%20Data.pdf" target="_blank" rel="noopener noreferrer">Data Visualization<span>Certificate · PDF · new tab</span>
+</a>
+<a href="images/certs/Dasar%20AI.pdf" target="_blank" rel="noopener noreferrer">Basic AI<span>Certificate · PDF · new tab</span>
+</a>
+<a href="images/certs/Dasar%20Git.pdf" target="_blank" rel="noopener noreferrer">Git and GitHub Fundamentals<span>Certificate · PDF · new tab</span>
+</a>
+<a href="images/certs/101.pdf" target="_blank" rel="noopener noreferrer">Programming Logic 101<span>Certificate · PDF · new tab</span>
+</a>
+<a href="images/certs/Memulai%20Pemrograman%20Software.pdf" target="_blank" rel="noopener noreferrer">Programming Basics for Software Development<span>Certificate · PDF · new tab</span>
+</a>
+</div>
+</details>
+</section>
+<section id="contact" class="section-shell">
+<p class="eyebrow">Get in touch</p>
+<h2>Have something<br>we could build together?</h2>
+<p>I’d be happy to talk about developer opportunities, practical problems, or an idea you’re working on.</p>
+<a class="button button-primary email-link" href="mailto:ranggaldrian143@gmail.com">ranggaldrian143@gmail.com</a>
+<div class="inline-links">
+<a href="https://www.linkedin.com/in/wahyuadjias/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+<a href="https://github.com/Rynikz" target="_blank" rel="noopener noreferrer">Explore my GitHub</a>
+</div>
+</section>
+</main>
+<footer class="section-shell">
+<a class="wordmark" href="#hero">wahyu<span>adji.</span>
+</a>
+<p>© <span id="year">2026</span> Wahyu Adji Agus Saputra.</p>
+<a href="#hero">Back to top</a>
+</footer>
 </body>
 </html>

@@ -1447,3 +1447,16 @@ section.section-shell:not(.hero) {
   .flow-grid p { min-height:0; }
   .case-facts>div { grid-template-columns:100px 1fr; }
 }
+
+/* Keep the hero's text column clear of its app artwork at every desktop width. */
+@media(min-width:1201px) {
+  .hero-description { max-width:540px; }
+  .hero-app-kardia { transform:translateY(-64px); }
+  .hero-app-nusakala { transform:translateY(12px); }
+  .hero-app-nusaverse { transform:translateY(-40px); }
+}
+@media(min-width:701px) {
+  .about-section { margin-top:48px; }
+  .back-link { margin-block:48px; }
+}
+.project-details summary { min-height:44px; }

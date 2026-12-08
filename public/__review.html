@@ -11,7 +11,7 @@ document.getElementById('all').onclick=async()=>{
   for(const w of [390,1101,1120,1440,1728]){
    await load(p,w);await preview.contentDocument.fonts.ready;
    const doc=preview.contentDocument;
-   const images=[...doc.images];await Promise.all(images.map(i=>i.decode().catch(()=>null)));
+   const images=[...doc.images];images.forEach(i=>i.loading='eager');await Promise.all(images.map(i=>i.decode().catch(()=>null)));
    const overflow=doc.documentElement.scrollWidth-doc.documentElement.clientWidth;
    const broken=images.filter(i=>!i.naturalWidth).map(i=>i.src);
    checks.push({path:p,width:w,overflow,broken,title:doc.title});

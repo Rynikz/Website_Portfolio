@@ -1417,3 +1417,33 @@ section.section-shell:not(.hero) {
 /* Keep keyboard focus visible on the inverse contact surface. */
 .contact-section a:focus-visible,
 .contact-section button:focus-visible { outline-color: #ffffff; }
+
+/* Final reading and interaction pass: consistent small type and generous hit areas. */
+.hero-disciplines,.hero-app span,.hero-bottom { font-size:14px; }
+.button { font-size:14px; font-weight:400; }
+.button-secondary { background:transparent; }
+.feature-copy h3 { font-size:17px; font-weight:500; }
+.project-focus,.feature-contribution,.visual-caption,.feature-foot { font-size:14px; }
+.project-meta,.tags li,.file-label { font-size:13px; }
+.project-info>p,.project-info .contribution,.project-details,.text-link { font-size:15px; }
+.project-info h3 { font-size:24px; }
+.contribution strong,.project-details summary { font-size:15px; font-weight:500; }
+.project-art .art-kicker,.project-art .art-caption { font-size:13px; }
+.about-portrait figcaption,.about-portrait figcaption span,.education-card p { font-size:14px; }
+.education-card h3 { font-size:16px; font-weight:400; }
+.inline-links { font-weight:400; }
+.inline-links a,.skill-grid a,.contact-email,.site-footer>a,.back-link {
+  display:inline-flex; align-items:center; gap:5px; min-height:44px; min-width:44px;
+}
+.skill-grid a,.contact-email { display:flex; }
+.text-link { display:flex; flex-direction:column; align-items:flex-start; justify-content:center; min-height:44px; padding-block:8px; }
+.wordmark { display:inline-flex; align-items:center; min-height:44px; }
+.flow-grid p { min-height:100px; }
+.hero-app img,.app-icon,.case-brand img { box-shadow:none; border:1px solid rgba(0,0,0,.07); }
+@media(max-width:700px) {
+  .feature-foot { flex-wrap:wrap; }
+  .feature-foot>span { max-width:100%; }
+  .hero-bottom { font-size:12px; }
+  .flow-grid p { min-height:0; }
+  .case-facts>div { grid-template-columns:100px 1fr; }
+}

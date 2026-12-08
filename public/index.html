@@ -3,111 +3,147 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0a0f1d">
-<title>Wahyu Adji | iOS Development, Machine Learning &amp; Robotics</title>
-<meta name="description" content="Wahyu Adji’s portfolio: Apple platform prototypes, hand-sign recognition with CNN and MobileNetV2, IoT automation, and STM32 robot motion control. Explore my work and contributions.">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<title>Wahyu Adji | AI, Machine Learning &amp; Data</title>
+<meta name="description" content="I build AI learning experiences, analyze waveform data, and work with computer vision. Explore my contributions, decisions, and lessons from real projects.">
 <link rel="canonical" href="https://rynikz-portfolio.vercel.app/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Wahyu Adji — iOS developer with a robotics foundation">
-<meta property="og:description" content="Explore how I build Apple experiences, computer vision projects, and connected systems.">
+<meta property="og:title" content="Wahyu Adji | AI, Machine Learning &amp; Data">
+<meta property="og:description" content="I build AI learning experiences, analyze waveform data, and work with computer vision. Explore my contributions, decisions, and lessons from real projects.">
 <meta property="og:url" content="https://rynikz-portfolio.vercel.app/">
 <meta property="og:image" content="https://rynikz-portfolio.vercel.app/images/profile/profile.jpg">
 <meta property="og:image:alt" content="Wahyu Adji Agus Saputra">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script src="script.js" defer>
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/script.js" defer>
 </script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Wahyu Adji Agus Saputra", "url": "https://rynikz-portfolio.vercel.app/", "sameAs": ["https://github.com/Rynikz", "https://www.linkedin.com/in/wahyuadjias/"], "alumniOf": {"@type": "CollegeOrUniversity", "name": "Yogyakarta State University"}, "knowsAbout": ["Swift", "Python", "C++", "ARKit", "Computer vision", "STM32", "Robot motion control"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Wahyu Adji Agus Saputra", "url": "https://rynikz-portfolio.vercel.app/", "sameAs": ["https://github.com/Rynikz", "https://www.linkedin.com/in/wahyuadjias/"], "alumniOf": {"@type": "CollegeOrUniversity", "name": "Yogyakarta State University"}, "knowsAbout": ["Python", "Swift", "Machine learning", "ECG waveform analysis", "Retrieval-augmented generation", "Data visualization", "ARKit", "Robotics"]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
 <nav class="nav-shell" aria-label="Main navigation">
-<a class="wordmark" href="#hero" aria-label="Wahyu Adji, home">wahyu<span>adji.</span>
+<a class="wordmark" href="/" aria-label="Wahyu Adji, home">wahyu adji<span aria-hidden="true">.</span>
 </a>
-<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" hidden>Menu <span aria-hidden="true">☰</span>
-</button>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" hidden>Menu</button>
 <div class="nav-links" id="nav-links">
-<a href="#projects">Work</a>
-<a href="#about">About</a>
-<a href="#experience">Experience</a>
-<a href="#contact" class="nav-contact">Let’s talk</a>
+<a href="/#projects">Work</a>
+<a href="/#about">About</a>
+<a href="/#experience">Experience</a>
+<a href="/#contact" class="nav-contact">Let’s talk <span aria-hidden="true">↗</span>
+</a>
 </div>
 </nav>
 </header>
 <main id="main">
 <section id="hero" class="hero section-shell">
 <div class="hero-copy">
-<p class="eyebrow">Wahyu Adji Agus Saputra · Developer</p>
-<h1>iOS developer.<br>
-<span>A robotics foundation.</span>
+<h1>From data.<br>
+<span>To useful experiences.</span>
 </h1>
-<p class="hero-description">I build Apple experiences, train computer vision models, and connect hardware with software. My tools include Swift, Python, and C++.</p>
+<p class="hero-description">I’m Wahyu Adji. I build with AI, analyze data, and turn technical ideas into experiences people can use.</p>
+<p class="hero-disciplines">AI · Machine learning · Data</p>
 <div class="hero-actions">
-<a class="button button-primary" href="#projects">Explore my work</a>
-<a class="button button-secondary" href="images/cv/CV-Wahyu-Adji-Saputra.pdf" download>Download résumé</a>
+<a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span>
+</a>
+<a class="button button-secondary" href="/images/cv/CV-Wahyu-Adji-Saputra.pdf" download>Download résumé</a>
 </div>
-<div class="hero-context">
+</div>
+<div class="hero-apps" aria-label="Three selected app projects">
+<a class="hero-app hero-app-kardia" href="/projects/kardia/">
+<img src="/images/apps/kardia.webp" alt="Kardia app logo" width="640" height="640" fetchpriority="high">
+<span>Kardia</span>
+</a>
+<a class="hero-app hero-app-nusakala" href="/projects/nusakala/">
+<img src="/images/apps/nusakala.webp" alt="Nusakala app logo" width="640" height="640">
+<span>Nusakala</span>
+</a>
+<a class="hero-app hero-app-nusaverse" href="/projects/nusaverse/">
+<img src="/images/apps/nusaverse.webp" alt="NusaVerse app logo" width="640" height="640">
+<span>NusaVerse</span>
+</a>
+</div>
+<div class="hero-bottom">
 <span>Based in Indonesia</span>
-<span>Apple Developer Academy, Jakarta</span>
+<span>Python · Swift · A foundation in robotics</span>
 </div>
-</div>
-<figure class="hero-portrait">
-<img src="images/profile/profile.jpg" alt="Wahyu Adji Agus Saputra" width="1106" height="836" fetchpriority="high">
-<figcaption>
-<span>Learning by building.</span>
-<span class="portrait-note">From motion control to interactive apps.</span>
-</figcaption>
-</figure>
 </section>
-<section id="projects" class="section-shell">
+<section id="projects" class="section-shell featured-section">
 <div class="section-heading">
-<div>
-<p class="eyebrow">Selected work</p>
-<h2>What I built.<br>How I built it.</h2>
+<h2>Selected work.</h2>
+<p class="section-intro">The problem. My contribution. What I learned.</p>
 </div>
-<p class="section-intro">A closer look at my contributions across apps, machine learning, and connected systems.</p>
+<div class="featured-list">
+<article class="featured-project" id="kardia">
+<div class="feature-copy">
+<h3>Kardia</h3>
+<p class="project-focus">ECG analysis · Generative AI</p>
+<p class="feature-title">From ECG findings<br>to better reasoning.</p>
+<p class="feature-description">Helping medical students connect what they see on an ECG with why their interpretation makes sense.</p>
+<p class="feature-contribution">I built waveform analysis, evaluated numerical outputs with MAE and MSE, and connected ten-step findings to AI reasoning feedback.</p>
+<a class="button button-primary" href="/projects/kardia/">Explore Kardia <span aria-hidden="true">↗</span>
+</a>
 </div>
-<div class="project-toolbar" id="project-toolbar" hidden>
-<div class="filters" role="group" aria-label="Filter projects">
-<button type="button" class="filter-button" data-filter="all" aria-pressed="true">All work</button>
-<button type="button" class="filter-button" data-filter="apple" aria-pressed="false">Apple apps</button>
-<button type="button" class="filter-button" data-filter="ai" aria-pressed="false">AI &amp; data</button>
-<button type="button" class="filter-button" data-filter="systems" aria-pressed="false">IoT &amp; robotics</button>
-</div>
-<p class="result-count" id="project-count" role="status" aria-live="polite" aria-atomic="true">6 projects</p>
-</div>
-<div class="project-grid">
-<article class="project-card" data-category="apple">
-<div class="project-art art-nusaverse" aria-hidden="true">
-<span class="art-kicker">NusaVerse</span>
-<strong>A pocket<br>museum.</strong>
-<span class="art-caption">Physical card. Digital discovery.</span>
-</div>
-<div class="project-info">
-<div class="project-meta">
-<span>Apple platforms</span>
-<span>Team · Proof of concept</span>
-</div>
-<h3>NusaVerse</h3>
-<p>Bringing Indonesian culture onto a student’s desk through an interactive AR diorama.</p>
-<p class="contribution">
-<strong>My contribution</strong>Implemented card-based image tracking with ARKit, managed 3D entities with RealityKit, and integrated audio using AVFoundation.</p>
-<ul class="tags" aria-label="NusaVerse technologies">
-<li>ARKit</li>
-<li>RealityKit</li>
-<li>AVFoundation</li>
-</ul>
-<details class="project-details">
-<summary>How I built it</summary>
-<p>A physical region card triggers its corresponding cultural diorama. My proof of concept connects image tracking, AR content, and audio playback. The 3D assets were created by a teammate.</p>
-</details>
+<a class="feature-visual" href="/projects/kardia/" aria-label="Read the Kardia case study">
+<img class="app-icon" src="/images/apps/kardia.webp" alt="Kardia app logo" width="640" height="640" loading="lazy">
+<span class="visual-caption">Learning application · In development</span>
+</a>
+<div class="feature-foot">
+<span>01 / ECG analysis & AI feedback</span>
+<span>Waveform analysis<span class="feature-secondary"> · MAE / MSE</span>
+</span>
 </div>
 </article>
+<article class="featured-project" id="nusakala">
+<div class="feature-copy">
+<h3>Nusakala</h3>
+<p class="project-focus">Retrieval-augmented generation</p>
+<p class="feature-title">A conversation<br>with history.</p>
+<p class="feature-description">Exploring how a chatbot can make Indonesian history more personal, and what it takes to make its answers dependable.</p>
+<p class="feature-contribution">I combined Apple Foundation Models with RAG and owned the chatbot implementation. Building four at once taught me to stabilize one before expanding.</p>
+<a class="button button-primary" href="/projects/nusakala/">Explore Nusakala <span aria-hidden="true">↗</span>
+</a>
+</div>
+<a class="feature-visual" href="/projects/nusakala/" aria-label="Read the Nusakala case study">
+<img class="app-icon" src="/images/apps/nusakala.webp" alt="Nusakala app logo" width="640" height="640" loading="lazy">
+<span class="visual-caption">Prototype · Reliability work remains</span>
+</a>
+<div class="feature-foot">
+<span>02 / AI chatbot developer</span>
+<span>RAG<span class="feature-secondary"> · Apple Foundation Models</span>
+</span>
+</div>
+</article>
+<article class="featured-project" id="nusaverse">
+<div class="feature-copy">
+<h3>NusaVerse</h3>
+<p class="project-focus">Augmented reality · Cultural learning</p>
+<p class="feature-title">A little card.<br>A world to explore.</p>
+<p class="feature-description">Bringing Indonesian culture onto a student’s desk through interactive AR dioramas, sound, and discovery.</p>
+<p class="feature-contribution">I built card recognition, anchored dioramas, and connected 3D interactions with audio, collaborating with developers, designers, and a 3D artist.</p>
+<a class="button button-primary" href="/projects/nusaverse/">Explore NusaVerse <span aria-hidden="true">↗</span>
+</a>
+</div>
+<a class="feature-visual" href="/projects/nusaverse/" aria-label="Read the NusaVerse case study">
+<img class="app-icon" src="/images/apps/nusaverse.webp" alt="NusaVerse app logo" width="640" height="640" loading="lazy">
+<span class="visual-caption">Proof of concept</span>
+</a>
+<div class="feature-foot">
+<span>03 / AR engineer</span>
+<span>Swift<span class="feature-secondary"> · ARKit / RealityKit</span>
+</span>
+</div>
+</article>
+</div>
+</section>
+<section id="additional-work" class="section-shell">
+<div class="section-heading">
+<h2>More ways I build.</h2>
+<p class="section-intro">Computer vision, data exploration, and the systems that shaped my approach.</p>
+</div>
+<div class="project-grid">
 <article class="project-card" data-category="ai">
 <div class="project-image image-signbridge">
 <img src="images/projects/signbridge.webp" alt="SignBridge interface showing a camera view, recognition controls, and Indonesian hand-sign references" width="900" height="1274" loading="lazy">
@@ -240,11 +276,6 @@
 <span>Proof of concept · Core Motion · Frontend</span>
 </article>
 <article>
-<h3>Nusakala</h3>
-<p>Contributed to an iPadOS MVP about the Majapahit era, combining an Indonesian map, a timeline, and character-based storytelling.</p>
-<span>MVP · iPadOS · Frontend</span>
-</article>
-<article>
 <h3>Beat</h3>
 <p>Designed the interface and information architecture for step-by-step CPR guidance, translating published AHA and St John Ambulance guidance into a digital tutorial.</p>
 <span>UI/UX design · Instructional content</span>
@@ -262,42 +293,64 @@
 </div>
 </details>
 </section>
-<section id="about" class="section-shell">
-<div class="section-heading">
-<div>
-<p class="eyebrow">About me</p>
-<h2>A practical way<br>of learning.</h2>
-</div>
-</div>
+<section id="about" class="section-shell about-section">
 <div class="about-layout">
+<figure class="about-portrait">
+<img src="/images/profile/profile.jpg" alt="Wahyu Adji Agus Saputra" width="1106" height="836" loading="lazy">
+<figcaption>Wahyu Adji Agus Saputra<br>
+<span>Developer · Indonesia</span>
+</figcaption>
+</figure>
 <div class="about-text">
-<p>I’m a Mechatronics Engineering Education graduate from Yogyakarta State University. My foundation in robotics taught me to break a system into parts, test how they interact, and work through the details until they connect.</p>
-<p>I now bring that approach to Apple app development and machine learning. At Apple Developer Academy, I work with teammates across research, design, and development to turn user needs into prototypes we can test.</p>
-<p>My experience ranges from capturing training images for SignBridge to coordinating motion programming for a competitive robotics team. I enjoy understanding both the software and the system around it.</p>
+<h2>Curious about data.<br>Grounded in building.</h2>
+<p>I’m a Mechatronics Engineering Education graduate from Yogyakarta State University, building a path in AI, machine learning, and data. Robotics taught me to break complex systems into smaller problems, test assumptions, and make the parts work together.</p>
+<p>Today, I apply that approach in Python and Swift. My work spans collecting images for a sign-language recognition project, analyzing ECG waveforms, and connecting reference data to generative AI. I’m interested in the whole journey: how data is prepared, how outputs are evaluated, and how a person experiences the result.</p>
+<p>At Apple Developer Academy, I work with teammates across research, design, and development. I’ve learned to communicate technical limits, take responsibility for my part, and make scope decisions that leave room to test. I want to keep building AI systems whose usefulness can be explained through evidence.</p>
 <div class="inline-links">
-<a href="https://github.com/Rynikz" target="_blank" rel="noopener noreferrer">GitHub</a>
-<a href="https://www.linkedin.com/in/wahyuadjias/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://github.com/Rynikz" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span>
+</a>
+<a href="https://www.linkedin.com/in/wahyuadjias/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span>
+</a>
+</div>
+<div class="education-card" id="education">
+<h3>Yogyakarta State University</h3>
+<p>Mechatronics Engineering Education · S.Pd.<br>2021–2025 · GPA 3.69 / 4.00</p>
 </div>
 </div>
-<aside id="education" class="education-card" aria-labelledby="education-title">
-<p class="eyebrow">Education</p>
-<h3 id="education-title">Yogyakarta State University</h3>
-<p>Mechatronics Engineering Education<br>
-<strong>S.Pd. · 2021–2025</strong>
-</p>
-<div class="gpa">
-<strong>3.69<span> / 4.00</span>
-</strong>
-<span>Grade point average</span>
 </div>
-</aside>
+</section>
+<section id="skills" class="section-shell">
+<div class="section-heading">
+<h2>Skills, with context.</h2>
+<p class="section-intro">What I use, and where I’ve used it.</p>
 </div>
+<div class="skill-grid">
+<article>
+<h3>AI & machine learning</h3>
+<p>Python, CNN, MobileNetV2, Apple Foundation Models, and RAG.</p>
+<a href="/projects/nusakala/">Chatbot integration & evaluation lessons <span aria-hidden="true">↗</span>
+</a>
+</article>
+<article>
+<h3>Data & evaluation</h3>
+<p>Waveform analysis, flagging methods, MAE, MSE, and Google Looker Studio.</p>
+<a href="/projects/kardia/">ECG findings & structured reference data <span aria-hidden="true">↗</span>
+</a>
+</article>
+<article>
+<h3>Product engineering</h3>
+<p>Swift, SwiftUI, ARKit, RealityKit, AVFoundation, and Core Motion.</p>
+<a href="/projects/nusaverse/">Interactive AR & team integration <span aria-hidden="true">↗</span>
+</a>
+</article>
+</div>
+<p class="supporting-skills">My systems foundation: C / C++, STM32, PID control, UART, Git, GitHub, Docker, JavaScript, Node.js, and AWS fundamentals.</p>
 </section>
 <section id="experience" class="section-shell">
 <div class="section-heading">
 <div>
-<p class="eyebrow">Experience & training</p>
-<h2>Building skills.<br>Working with people.</h2>
+
+<h2>Experience. In practice.</h2>
 </div>
 <p class="section-intro">Learning programs and a university robotics team shaped how I research, build, and collaborate.</p>
 </div>
@@ -308,7 +361,7 @@
 <div>
 <h3>Apple Developer Academy @ UC, Jakarta</h3>
 <p class="role">Learner · Apple Platform Development</p>
-<p>Work in multidisciplinary teams on user research, UI/UX, prototyping, and iOS/iPadOS experiences. Implemented AR image tracking in NusaVerse and explored Apple Watch motion sensing in BurnBody.</p>
+<p>Work across research, design, and development in multidisciplinary teams. Built AR interactions for NusaVerse, a history chatbot with RAG for Nusakala, and ECG analysis and AI reasoning feedback for Kardia. Also explored Apple Watch motion sensing in BurnBody.</p>
 </div>
 </article>
 <article class="experience-row">
@@ -326,7 +379,7 @@
 <div>
 <h3>AWS re/Start · Orbit Future Academy</h3>
 <p class="role">Cloud Computing Training</p>
-<p>Completed cloud training covering AWS fundamentals, Python, Linux, and networking. Earned the AWS re/Start Graduate credential in October 2025.</p>
+<p>Completed hands-on training in Linux commands, Python scripting, networking, and AWS fundamentals. Worked with Amazon EC2 for virtual servers, S3 for file storage, and IAM for access permissions. Earned the AWS re/Start Graduate credential in October 2025.</p>
 </div>
 </article>
 <article class="experience-row">
@@ -340,37 +393,11 @@
 </article>
 </div>
 </section>
-<section id="skills" class="section-shell">
-<div class="section-heading">
-<div>
-<p class="eyebrow">Technical toolkit</p>
-<h2>Tools, with context.</h2>
-</div>
-</div>
-<div class="skill-grid">
-<article>
-<h3>Apple development</h3>
-<p>Swift · SwiftUI · ARKit · RealityKit · AVFoundation · Core Motion</p>
-<a href="#projects">Applied in Apple Academy projects</a>
-</article>
-<article>
-<h3>Machine learning &amp; data</h3>
-<p>Python · CNN · MobileNetV2 · Google Looker Studio</p>
-<a href="#projects">Applied in SignBridge &amp; dashboards</a>
-</article>
-<article>
-<h3>Embedded systems</h3>
-<p>C / C++ · STM32 · STM32CubeMX · UART · PID control</p>
-<a href="#projects">Applied in competitive robotics</a>
-</article>
-</div>
-<p class="supporting-skills">Additional tools &amp; foundations: Git, GitHub, Docker, JavaScript, Node.js, and AWS fundamentals.</p>
-</section>
 <section id="awards" class="section-shell">
 <div class="section-heading">
 <div>
-<p class="eyebrow">Honors & awards</p>
-<h2>Results we earned<br>as a team.</h2>
+
+<h2>Results we earned together.</h2>
 </div>
 <p class="section-intro">MOBO-EVO, Indonesian Robot Contest (KRI), Wheeled Soccer Robot Division.</p>
 </div>
@@ -404,8 +431,8 @@
 <section id="certifications" class="section-shell">
 <div class="section-heading">
 <div>
-<p class="eyebrow">Continued learning</p>
-<h2>Course credentials.</h2>
+
+<h2>Learning, with evidence.</h2>
 </div>
 <p class="section-intro">Selected coursework in programming, AI, and data. Open the original certificates for details.</p>
 </div>
@@ -441,22 +468,26 @@
 </div>
 </details>
 </section>
-<section id="contact" class="section-shell">
-<p class="eyebrow">Get in touch</p>
-<h2>Have something<br>we could build together?</h2>
-<p>I’d be happy to talk about developer opportunities, practical problems, or an idea you’re working on.</p>
-<a class="button button-primary email-link" href="mailto:ranggaldrian143@gmail.com">ranggaldrian143@gmail.com</a>
+
+<section id="contact" class="contact-section">
+<div class="section-shell">
+<h2>Let’s build<br>something useful.</h2>
+<p>I’m exploring opportunities in AI, machine learning, and data.<br>Let’s talk about the problems your team is working on.</p>
+<a class="button button-light email-link" href="mailto:ranggaldrian143@gmail.com">Get in touch <span aria-hidden="true">↗</span>
+</a>
+<a class="contact-email" href="mailto:ranggaldrian143@gmail.com">ranggaldrian143@gmail.com</a>
 <div class="inline-links">
-<a href="https://www.linkedin.com/in/wahyuadjias/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
-<a href="https://github.com/Rynikz" target="_blank" rel="noopener noreferrer">Explore my GitHub</a>
+<a href="https://www.linkedin.com/in/wahyuadjias/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://github.com/Rynikz" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
 </div>
 </section>
 </main>
-<footer class="section-shell">
-<a class="wordmark" href="#hero">wahyu<span>adji.</span>
+<footer class="section-shell site-footer">
+<a class="wordmark" href="/">wahyu adji.</a>
+<p>© <span id="year">2026</span> Wahyu Adji Agus Saputra</p>
+<a href="#main">Back to top <span aria-hidden="true">↑</span>
 </a>
-<p>© <span id="year">2026</span> Wahyu Adji Agus Saputra.</p>
-<a href="#hero">Back to top</a>
 </footer>
 </body>
 </html>

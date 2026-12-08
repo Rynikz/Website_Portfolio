@@ -918,7 +918,7 @@ summary {
 
 }
 
-@media(max-width:1100px) {
+@media(max-width:1200px) {
   .hero h1 {
   font-size:70px
 }
@@ -1413,3 +1413,7 @@ section.section-shell:not(.hero) {
 
 }
 
+
+/* Keep keyboard focus visible on the inverse contact surface. */
+.contact-section a:focus-visible,
+.contact-section button:focus-visible { outline-color: #ffffff; }

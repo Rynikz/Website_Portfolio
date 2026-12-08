@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<title>Kardia | Wahyu Adji</title>
+<meta name="description" content="Helping medical students connect what they see on an ECG with why their interpretation makes sense.">
+<link rel="canonical" href="https://rynikz-portfolio.vercel.app/projects/kardia/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kardia | Wahyu Adji">
+<meta property="og:description" content="Helping medical students connect what they see on an ECG with why their interpretation makes sense.">
+<meta property="og:url" content="https://rynikz-portfolio.vercel.app/projects/kardia/">
+<meta property="og:image" content="https://rynikz-portfolio.vercel.app/images/apps/kardia.webp">
+<meta property="og:image:alt" content="Kardia app logo">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/script.js" defer>
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<nav class="nav-shell" aria-label="Main navigation">
+<a class="wordmark" href="/" aria-label="Wahyu Adji, home">wahyu adji<span aria-hidden="true">.</span>
+</a>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" hidden>Menu</button>
+<div class="nav-links" id="nav-links">
+<a href="/#projects">Work</a>
+<a href="/#about">About</a>
+<a href="/#experience">Experience</a>
+<a href="/#contact" class="nav-contact">Let’s talk <span aria-hidden="true">→</span>
+</a>
+</div>
+</nav>
+</header>
+<main id="main">
+<div class="section-shell">
+<a class="back-link" href="/#projects">
+<span aria-hidden="true">←</span> All work</a>
+<section class="case-hero">
+<div>
+<h1>Kardia</h1>
+<p class="case-title">From ECG findings<br>to better reasoning.</p>
+<p class="case-summary">Helping medical students connect what they see on an ECG with why their interpretation makes sense.</p>
+<ul class="tags" aria-label="Technologies">
+<li>Waveform analysis</li>
+<li>MAE / MSE</li>
+<li>Apple Foundation Models</li>
+</ul>
+</div>
+<div class="case-brand">
+<img src="/images/apps/kardia.webp" alt="Kardia app logo" width="640" height="640" fetchpriority="high">
+</div>
+</section>
+<dl class="case-facts">
+<div>
+<dt>My role</dt>
+<dd>ECG analysis & AI feedback</dd>
+</div>
+<div>
+<dt>Collaboration</dt>
+<dd>Team project · My focus: data & AI</dd>
+</div>
+<div>
+<dt>Project stage</dt>
+<dd>Learning application · In development</dd>
+</div>
+</dl>
+<div class="case-story">
+<section class="story-section" id="story-1">
+<div class="story-label">
+<span>01</span>
+<p>The problem</p>
+</div>
+<div class="story-body">
+<h2>Recognizing a pattern is only the beginning.</h2>
+<p>A medical student can recognize an ECG pattern without being able to explain which findings support that interpretation. Our team built Kardia to give students structured practice in making those connections.</p>
+<p>My contribution focused on the data behind the learning experience and the feedback students received.</p>
+</div>
+</section>
+<section class="story-section" id="story-2">
+<div class="story-label">
+<span>02</span>
+<p>What I built</p>
+</div>
+<div class="story-body">
+<h2>A path from waveform to reasoning.</h2>
+<p>I built an ECG waveform analysis pipeline using a flagging method to produce findings and answer keys for the app’s ten-step reading workflow. I evaluated its numerical outputs using mean absolute error and mean squared error, giving me a way to examine measurement errors against reference values.</p>
+<p>Those findings then became reference data for the reasoning feedback I built with Apple Foundation Models. The model receives the student’s answers, their explanation, and the case’s ten findings. It uses that context to generate feedback about how their reasoning relates to the evidence.</p>
+<p>The learning goal is specific: students should be able to explain why their interpretation follows from what they observed on the waveform. That shaped my work on both the reference findings and the feedback.</p>
+</div>
+</section>
+<section class="story-section" id="story-3">
+<div class="story-label">
+<span>03</span>
+<p>Working with people</p>
+</div>
+<div class="story-body">
+<h2>Making the technical choices understandable.</h2>
+<p>Our team also sought input through discussions with the Indonesian Heart Association, PERKI, and a cardiologist adviser. Working with medical and product perspectives reinforced the importance of explaining how the findings were produced, what the feedback was assessing, and where further evaluation was needed.</p>
+</div>
+</section>
+<section class="story-section" id="story-4">
+<div class="story-label">
+<span>04</span>
+<p>What it demonstrates</p>
+</div>
+<div class="story-body">
+<h2>Two kinds of quality. Two kinds of evaluation.</h2>
+<p>Kardia brought together waveform analysis, numerical evaluation, structured reference data, and generative AI around a learning problem. It taught me to treat measurement quality and feedback quality as separate things to evaluate.</p>
+<p>A separate model for ECG classification is a future direction I want to explore using this data. My current work provides the analysis and reasoning feedback foundation for that next step.</p>
+</div>
+</section>
+</div>
+<section class="flow-section">
+<h2>How it works.</h2>
+<p class="section-intro">A walkthrough of the implementation.</p>
+<ol class="flow-grid">
+<li>
+<span class="flow-number">01</span>
+<h3>Analyze</h3>
+<p>ECG waveform data is analyzed with a flagging method.</p>
+</li>
+<li>
+<span class="flow-number">02</span>
+<h3>Structure</h3>
+<p>The analysis produces findings for the ten-step reading workflow.</p>
+</li>
+<li>
+<span class="flow-number">03</span>
+<h3>Evaluate</h3>
+<p>MAE and MSE help examine numerical errors against reference values.</p>
+</li>
+<li>
+<span class="flow-number">04</span>
+<h3>Give feedback</h3>
+<p>Apple Foundation Models receives the findings, student answers, and explanation to generate reasoning feedback.</p>
+</li>
+</ol>
+<a class="text-link" href="https://github.com/Black-Belt-Developer/kardia-app" target="_blank" rel="noopener noreferrer">Explore the team’s repository <span aria-hidden="true">→</span>
+</a>
+</section>
+<aside class="case-takeaway">
+<p>What I take forward</p>
+<blockquote>A useful answer should connect an interpretation to the evidence behind it.</blockquote>
+</aside>
+<a class="next-project" href="/projects/nusakala/">
+<div>
+<span>Next project</span>
+<h2>Nusakala <span aria-hidden="true">→</span>
+</h2>
+<p>Retrieval-augmented generation</p>
+</div>
+<img src="/images/apps/nusakala.webp" alt="Nusakala app logo" width="640" height="640" loading="lazy">
+</a>
+</div>
+</main>
+<footer class="section-shell site-footer">
+<a class="wordmark" href="/">wahyu adji.</a>
+<p>© <span id="year">2026</span> Wahyu Adji Agus Saputra</p>
+<a href="#main">Back to top <span aria-hidden="true">↑</span>
+</a>
+</footer>
+</body>
+</html>

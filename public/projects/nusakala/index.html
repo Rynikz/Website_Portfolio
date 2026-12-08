@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<title>Nusakala | Wahyu Adji</title>
+<meta name="description" content="Exploring how a chatbot can make Indonesian history more personal, and what it takes to make its answers dependable.">
+<link rel="canonical" href="https://rynikz-portfolio.vercel.app/projects/nusakala/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nusakala | Wahyu Adji">
+<meta property="og:description" content="Exploring how a chatbot can make Indonesian history more personal, and what it takes to make its answers dependable.">
+<meta property="og:url" content="https://rynikz-portfolio.vercel.app/projects/nusakala/">
+<meta property="og:image" content="https://rynikz-portfolio.vercel.app/images/apps/nusakala.webp">
+<meta property="og:image:alt" content="Nusakala app logo">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/script.js" defer>
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<nav class="nav-shell" aria-label="Main navigation">
+<a class="wordmark" href="/" aria-label="Wahyu Adji, home">wahyu adji<span aria-hidden="true">.</span>
+</a>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" hidden>Menu</button>
+<div class="nav-links" id="nav-links">
+<a href="/#projects">Work</a>
+<a href="/#about">About</a>
+<a href="/#experience">Experience</a>
+<a href="/#contact" class="nav-contact">Let’s talk <span aria-hidden="true">↗</span>
+</a>
+</div>
+</nav>
+</header>
+<main id="main">
+<div class="section-shell">
+<a class="back-link" href="/#projects">
+<span aria-hidden="true">←</span> All work</a>
+<section class="case-hero">
+<div>
+<h1>Nusakala</h1>
+<p class="case-title">A conversation<br>with history.</p>
+<p class="case-summary">Exploring how a chatbot can make Indonesian history more personal, and what it takes to make its answers dependable.</p>
+<ul class="tags" aria-label="Technologies">
+<li>RAG</li>
+<li>Apple Foundation Models</li>
+<li>Scope & evaluation</li>
+</ul>
+</div>
+<div class="case-brand">
+<img src="/images/apps/nusakala.webp" alt="Nusakala app logo" width="640" height="640" fetchpriority="high">
+</div>
+</section>
+<dl class="case-facts">
+<div>
+<dt>My role</dt>
+<dd>AI chatbot developer</dd>
+</div>
+<div>
+<dt>Collaboration</dt>
+<dd>Team project · Solo AI implementation</dd>
+</div>
+<div>
+<dt>Project stage</dt>
+<dd>Prototype · Reliability work remains</dd>
+</div>
+</dl>
+<div class="case-story">
+<section class="story-section" id="story-1">
+<div class="story-label">
+<span>01</span>
+<p>The problem</p>
+</div>
+<div class="story-body">
+<h2>Making room for a student’s curiosity.</h2>
+<p>A student exploring Indonesian history may have questions that a fixed timeline or prepared explanation does not answer. In Nusakala, I wanted to make room for that curiosity through a chatbot that could support a more personalized learning experience.</p>
+</div>
+</section>
+<section class="story-section" id="story-2">
+<div class="story-label">
+<span>02</span>
+<p>What I built</p>
+</div>
+<div class="story-body">
+<h2>Historical reference material, in the conversation.</h2>
+<p>I took responsibility for the AI chatbot component, combining Apple Foundation Models with retrieval-augmented generation, or RAG, to provide historical reference material as context for responses. This extended the app’s map, timeline, and character-based storytelling with a conversational way to explore its subject.</p>
+<p>The responses remained inconsistent. I had a prototype, but I had not reached the level of reliability I wanted for a history learning experience.</p>
+</div>
+</section>
+<section class="story-section" id="story-3">
+<div class="story-label">
+<span>03</span>
+<p>The hard decision</p>
+</div>
+<div class="story-body">
+<h2>Four chatbots divided my attention.</h2>
+<p>One decision made that challenge harder: I attempted four chatbot implementations in parallel while handling the AI work alone within a limited timeline. Each additional chatbot introduced more behavior to develop and verify, dividing the time available to stabilize any single experience.</p>
+</div>
+</section>
+<section class="story-section" id="story-4">
+<div class="story-label">
+<span>04</span>
+<p>What I would change</p>
+</div>
+<div class="story-body">
+<h2>Start with one. Make it dependable.</h2>
+<p>If I rebuilt Nusakala, I would start with one chatbot and a clearly defined historical scope. I would test its responses against reference material, understand where it failed, and stabilize that experience before expanding.</p>
+<p>Nusakala gave me practical experience integrating generative AI and retrieval, alongside a lesson in prioritization. Taking ownership of AI development also means making quality targets and technical limits visible to the team, so we can agree on a scope we have enough time to evaluate.</p>
+</div>
+</section>
+</div>
+<section class="flow-section">
+<h2>How it works.</h2>
+<p class="section-intro">A walkthrough of the implementation.</p>
+<ol class="flow-grid">
+<li>
+<span class="flow-number">01</span>
+<h3>Ask</h3>
+<p>A student asks a question about Indonesian history.</p>
+</li>
+<li>
+<span class="flow-number">02</span>
+<h3>Retrieve</h3>
+<p>RAG supplies historical reference material as context.</p>
+</li>
+<li>
+<span class="flow-number">03</span>
+<h3>Generate</h3>
+<p>Apple Foundation Models generates a contextual response.</p>
+</li>
+<li>
+<span class="flow-number">04</span>
+<h3>Review</h3>
+<p>Responses in the prototype remain inconsistent; reliability needs further evaluation.</p>
+</li>
+</ol>
+</section>
+<aside class="case-takeaway">
+<p>What I take forward</p>
+<blockquote>One well-evaluated chatbot would have been a stronger foundation than four unfinished experiences.</blockquote>
+</aside>
+<a class="next-project" href="/projects/nusaverse/">
+<div>
+<span>Next project</span>
+<h2>NusaVerse <span aria-hidden="true">↗</span>
+</h2>
+<p>Augmented reality · Cultural learning</p>
+</div>
+<img src="/images/apps/nusaverse.webp" alt="NusaVerse app logo" width="640" height="640" loading="lazy">
+</a>
+</div>
+</main>
+<footer class="section-shell site-footer">
+<a class="wordmark" href="/">wahyu adji.</a>
+<p>© <span id="year">2026</span> Wahyu Adji Agus Saputra</p>
+<a href="#main">Back to top <span aria-hidden="true">↑</span>
+</a>
+</footer>
+</body>
+</html>
